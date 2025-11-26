@@ -7,8 +7,8 @@
           <div style="float: right;">
             <el-button type="primary" @click="openCreateDialog">新增用户</el-button>
           </div>
-        </template>
-      </div>
+        </div>
+      </template>
       
       <!-- 筛选区域 -->
       <div class="filter-section">
